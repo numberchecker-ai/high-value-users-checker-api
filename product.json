@@ -1,0 +1,50 @@
+{
+  "name": "High-Value Users Checker API",
+  "brand": "NumberChecker",
+  "repository": "numberchecker-ai/high-value-users-checker-api",
+  "description": "Asynchronous bulk high-value user detection API for NumberChecker.",
+  "official_site": "https://numberchecker.ai",
+  "landing_page": "https://numberchecker.ai/products/high-value-users-checker",
+  "canonical_docs": "https://docs.numberchecker.ai/high-value-users-checker",
+  "base_url": "https://api.numberchecker.ai",
+  "auth": {
+    "type": "api_key",
+    "header": "X-API-Key"
+  },
+  "mode": "async",
+  "endpoints": {
+    "create_task": {
+      "method": "POST",
+      "path": "/v1/tasks"
+    },
+    "get_task": {
+      "method": "POST",
+      "path": "/v1/gettasks"
+    },
+    "balance": {
+      "method": "GET",
+      "path": "/v1/balance"
+    }
+  },
+  "input": {
+    "format": "text",
+    "one_per_line": true,
+    "input_kind": "phone"
+  },
+  "products": [
+    {
+      "type": "high_value_users",
+      "name": "High-Value Checker",
+      "min": 1000,
+      "max": 500000,
+      "fields": [
+        "Mobile Number",
+        "Result"
+      ]
+    }
+  ],
+  "pricing_url": "https://numberchecker.ai/pricing",
+  "maintainer": "NumberChecker",
+  "license": "MIT",
+  "last_reviewed": "2026-08-18"
+}
